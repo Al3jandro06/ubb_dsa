@@ -47,5 +47,3 @@ A C++ ATM simulation built to demonstrate core data structures and algorithms in
 - **Key Concepts:** OOP, templates, dynamic programming, ordered data structures
 
 ```
-
----
