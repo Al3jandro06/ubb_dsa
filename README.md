@@ -46,22 +46,6 @@ A C++ ATM simulation built to demonstrate core data structures and algorithms in
 - **Language:** C++
 - **Key Concepts:** OOP, templates, dynamic programming, ordered data structures
 
----
-
-## Getting Started
-
-```bash
-# Clone the repository
-git clone https://github.com/<your-username>/<repo-name>.git
-
-# Navigate to the desired version
-cd v1   # or v2
-
-# Compile
-g++ -o atm main.cpp
-
-# Run
-./atm
 ```
 
 ---
